@@ -86,25 +86,14 @@ body {
   font-size: clamp(1.6rem, 4.5vw, 2.4rem);
 }
 
-.card small {
-  color: var(--muted);
-  font-size: 0.85rem;
-}
-
 @media (max-width: 900px) {
   .grid {
     grid-template-columns: 1fr 1fr;
-  }
-  .card:last-child {
-    grid-column: 1 / -1;
   }
 }
 
 @media (max-width: 640px) {
   .grid {
     grid-template-columns: 1fr;
-  }
-  .card:last-child {
-    grid-column: auto;
   }
 }
