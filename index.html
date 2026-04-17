@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horloges Dynamiques</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Horloges Dynamiques</h1>
+        <p>Affichage en temps réel avec décalages personnalisés</p>
+      </header>
+
+      <section class="grid" aria-label="Horloges en direct">
+        <article class="card">
+          <h2>Heure actuelle</h2>
+          <p class="date" id="date-now">--</p>
+          <p class="time" id="time-now">--:--:--</p>
+          <small>Référence locale</small>
+        </article>
+
+        <article class="card">
+          <h2>Heure + 57 secondes</h2>
+          <p class="date" id="date-plus-57">--</p>
+          <p class="time" id="time-plus-57">--:--:--</p>
+          <small>Décalage positif</small>
+        </article>
+
+        <article class="card">
+          <h2>Heure + 45 secondes</h2>
+          <p class="date" id="date-plus-45">--</p>
+          <p class="time" id="time-plus-45">--:--:--</p>
+          <small>(+57s puis -12s)</small>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
